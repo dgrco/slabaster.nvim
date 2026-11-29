@@ -37,8 +37,8 @@ local p = {
   groups = {
     Label                        = { fg = "#7fffd4" },
     Search                       = { bg = "#668b8b" },
-    IncSearch                    = { fg = "#8b2323", bg = "#ee799f" },
-    CurSearch                    = { fg = "#8b2323", bg = "#ee799f" },
+    IncSearch                    = { fg = "#072626", bg = "#d3b58d" },
+    CurSearch                    = { fg = "#072626", bg = "#d3b58d" },
     ["@constant"]                = { fg = "#d3b58d" },
     ["@variable.builtin"]        = { fg = "#ffffff" },
     ["@variable.parameter"]      = { fg = "#c8d4ec" },
