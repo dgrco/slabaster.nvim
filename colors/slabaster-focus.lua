@@ -59,7 +59,6 @@ local p = {
     ["@markup.heading.6"]     = { fg = "#e0ad82", bold = true },
     ["@function.call"]        = { fg = "#d0c5a9" },
     ["@function.method.call"] = { fg = "#d0c5a9" },
-    ["@method.call"]          = { fg = "#d0c5a9" },
     ["@lsp.type.function"]    = { fg = "#d0c5a9" },
     ["@lsp.type.method"]      = { fg = "#d0c5a9" },
     ["@constant"]             = { fg = "#bfc9db" },

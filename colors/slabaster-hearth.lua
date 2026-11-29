@@ -47,7 +47,6 @@ local p = {
     CurSearch                             = { fg = "#0a0a0a", bg = "#e09a3e" },
     ["@function.call"]                    = { fg = "#d8603e" },
     ["@function.method.call"]             = { fg = "#d8603e" },
-    ["@method.call"]                      = { fg = "#d8603e" },
     ["@lsp.type.function"]                = { fg = "#d8603e" },
     ["@lsp.type.method"]                  = { fg = "#d8603e" },
     ["@lsp.type.macro"]                   = { fg = "#7097ab" },
