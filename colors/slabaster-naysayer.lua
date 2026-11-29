@@ -39,6 +39,26 @@ local p = {
 
   red         = "#e05252",
   green       = "#3fdf1f",
+
+  groups = {
+    ["@variable.builtin"]          = { fg = "#ffffff" },
+    ["@keyword.import"]            = { fg = "#ffffff" },
+    ["@keyword.import.c"]          = { fg = "#90ee90" },
+    ["@keyword.import.cpp"]        = { fg = "#90ee90" },
+    ["@keyword.directive"]         = { fg = "#90ee90" },
+    ["@keyword.directive.define"]  = { fg = "#90ee90" },
+    ["@constructor.python"]        = { fg = "#ffffff" },
+    ["@constructor.c_sharp"]       = { fg = "#ffffff" },
+    ["@constructor.javascript"]    = { fg = "#ffffff" },
+    ["@constructor.typescript"]    = { fg = "#ffffff" },
+    ["@constructor.tsx"]           = { fg = "#ffffff" },
+    ["@constructor.lua"]           = { fg = "#d3b58d" },
+    ["@variable.parameter.bash"]   = { fg = "#d3b58d" },
+    ["@function.macro.rust"]       = { fg = "#d3b58d" },
+    ["@type.builtin.python"]       = { fg = "#90ee90" },
+    ["@attribute.python"]          = { fg = "#98fb98" },
+    ["@string.escape.python"]      = { fg = "#7fffd4" },
+  },
 }
 
 require("slabaster.theme").load("slabaster-naysayer", p)

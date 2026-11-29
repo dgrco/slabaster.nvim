@@ -369,7 +369,27 @@
       "settings": { "foreground": "#d3b58d" }
     },
     {
-      "scope": ["keyword.control.import", "keyword.control.export", "keyword.control.from", "keyword.control.directive.include", "keyword.other.import", "keyword.other.using"],
+      "scope": ["keyword.control.import", "keyword.control.export", "keyword.control.from", "keyword.other.import", "keyword.other.using", "variable.language"],
+      "settings": { "foreground": "#ffffff" }
+    },
+    {
+      "scope": ["keyword.control.directive.include"],
+      "settings": { "foreground": "#90ee90" }
+    },
+    {
+      "scope": ["entity.name.function.macro.rust"],
+      "settings": { "foreground": "#d3b58d" }
+    },
+    {
+      "scope": ["meta.function.decorator.python", "entity.name.function.decorator.python", "punctuation.definition.decorator.python"],
+      "settings": { "foreground": "#98fb98" }
+    },
+    {
+      "scope": ["constant.character.escape.python"],
+      "settings": { "foreground": "#7fffd4" }
+    },
+    {
+      "scope": ["support.type.python"],
       "settings": { "foreground": "#90ee90" }
     },
     {
