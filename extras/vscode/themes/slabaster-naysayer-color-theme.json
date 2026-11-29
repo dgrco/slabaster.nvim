@@ -27,8 +27,8 @@
     "editorCursor.background": "#072626",
     "editor.lineHighlightBackground": "#0a2d2d",
     "editor.lineHighlightBorder": "#00000000",
-    "editor.selectionBackground": "#1a5053",
-    "editor.inactiveSelectionBackground": "#1a505380",
+    "editor.selectionBackground": "#0000ff",
+    "editor.inactiveSelectionBackground": "#0000ff80",
     "editor.selectionHighlightBackground": "#1a505380",
     "editor.wordHighlightBackground": "#1a505380",
     "editor.wordHighlightStrongBackground": "#1a5053",
@@ -263,8 +263,8 @@
   "semanticTokenColors": {
     "function": "#d3b58d",
     "method": "#d3b58d",
-    "function.declaration": "#c8d4ec",
-    "method.declaration": "#c8d4ec",
+    "function.declaration": "#ffffff",
+    "method.declaration": "#ffffff",
     "function.defaultLibrary": "#d3b58d",
     "method.defaultLibrary": "#d3b58d",
     "variable.defaultLibrary": "#d3b58d",
@@ -273,23 +273,31 @@
     "property": "#d3b58d",
     "variable.readonly.defaultLibrary": "#7fffd4",
     "enumMember": "#7fffd4",
+    "variable.declaration": "#c8d4ec",
+    "parameter.declaration": "#c8d4ec",
+    "property.declaration": "#c8d4ec",
+    "enumMember.declaration": "#c8d4ec",
     "type": "#98fb98",
     "class": "#98fb98",
     "struct": "#98fb98",
     "enum": "#98fb98",
     "interface": "#98fb98",
     "typeParameter": "#98fb98",
-    "namespace": "#98fb98",
-    "macro": "#7fffd4",
+    "namespace": "#7fffd4",
+    "macro": "#c8d4ec",
     "keyword": "#ffffff",
     "comment": "#3fdf1f",
     "string": "#0fdfaf",
-    "number": "#7fffd4"
+    "number": "#d3b58d"
   },
   "tokenColors": [
     {
-      "scope": ["source", "variable", "variable.other", "variable.parameter", "meta.definition.variable", "support.variable.property", "variable.other.property", "variable.other.object", "entity.name.variable"],
+      "scope": ["source", "variable", "variable.other", "meta.definition.variable", "support.variable.property", "variable.other.property", "variable.other.object", "entity.name.variable"],
       "settings": { "foreground": "#d3b58d" }
+    },
+    {
+      "scope": ["variable.parameter"],
+      "settings": { "foreground": "#c8d4ec" }
     },
     {
       "scope": ["comment", "punctuation.definition.comment", "string.comment"],
@@ -305,10 +313,10 @@
     },
     {
       "scope": ["constant.numeric"],
-      "settings": { "foreground": "#7fffd4" }
+      "settings": { "foreground": "#d3b58d" }
     },
     {
-      "scope": ["constant.language", "constant.other.enum", "variable.other.enummember", "variable.other.constant", "support.constant"],
+      "scope": ["constant.language", "constant.other.enum", "variable.other.enummember", "variable.other.constant", "support.constant", "entity.name.namespace", "entity.name.label"],
       "settings": { "foreground": "#7fffd4" }
     },
     {
@@ -332,12 +340,12 @@
       "settings": { "foreground": "#ffffff" }
     },
     {
-      "scope": ["storage.type", "entity.name.type", "entity.name.class", "entity.name.struct", "entity.name.enum", "entity.name.namespace", "entity.other.inherited-class", "support.type", "support.class", "entity.name.type.class"],
+      "scope": ["storage.type", "entity.name.type", "entity.name.class", "entity.name.struct", "entity.name.enum", "entity.other.inherited-class", "support.type", "support.class", "entity.name.type.class"],
       "settings": { "foreground": "#98fb98" }
     },
     {
       "scope": ["entity.name.function", "meta.definition.function entity.name.function", "meta.definition.method entity.name.function"],
-      "settings": { "foreground": "#c8d4ec" }
+      "settings": { "foreground": "#ffffff" }
     },
     {
       "scope": ["meta.function-call entity.name.function", "meta.function-call.generic", "meta.method-call entity.name.function", "variable.function"],
@@ -348,8 +356,12 @@
       "settings": { "foreground": "#90ee90" }
     },
     {
-      "scope": ["meta.preprocessor", "keyword.control.directive", "punctuation.definition.directive", "entity.name.function.preprocessor", "entity.name.function.macro", "support.function.macro"],
-      "settings": { "foreground": "#7fffd4" }
+      "scope": ["meta.preprocessor", "keyword.control.directive", "punctuation.definition.directive"],
+      "settings": { "foreground": "#90ee90" }
+    },
+    {
+      "scope": ["entity.name.function.preprocessor", "entity.name.function.macro", "support.function.macro"],
+      "settings": { "foreground": "#c8d4ec" }
     },
     {
       "scope": ["keyword.control.import", "keyword.control.export", "keyword.control.from", "keyword.control.directive.include", "keyword.other.import", "keyword.other.using"],
