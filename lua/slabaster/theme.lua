@@ -171,7 +171,6 @@ function M.load(name, p)
     ["@variable.member"]       = { fg = p.fg },
     ["@function"]              = { link = "Function" },
     ["@function.builtin"]      = { fg = p.builtin },
-    ["@function.builtin.call"] = { fg = p.builtin },
     ["@function.call"]         = { fg = p.fg },
     ["@function.method.call"]  = { fg = p.fg },
     ["@function.macro"]        = { fg = p.macro or p.builtin },
