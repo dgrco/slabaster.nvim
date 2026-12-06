@@ -1,9 +1,9 @@
 [colors.primary]
-background = "#121212"
+background = "#12111a"
 foreground = "#e0def4"
 
 [colors.cursor]
-text = "#121212"
+text = "#12111a"
 cursor = "#e0def4"
 
 [colors.selection]
@@ -11,7 +11,7 @@ text = "#e0def4"
 background = "#2d2832"
 
 [colors.normal]
-black   = "#121212"
+black   = "#12111a"
 red     = "#eb6f92"
 green   = "#9ccfd8"
 yellow  = "#f6c177"

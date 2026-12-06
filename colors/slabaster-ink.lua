@@ -1,8 +1,8 @@
 local p = {
-  bg          = "#121212",
+  bg          = "#12111a",
   bg_alt      = "#1a1c24",
   bg_float    = "#1a1c24",
-  bg_cursor   = "#191b1c",
+  bg_cursor   = "#1b1a27",
   bg_select   = "#282b37",
   bg_visual   = "#2d2832",
   border      = "#44415a",
@@ -10,7 +10,7 @@ local p = {
   fg_dim      = "#908caa",
   fg_faint    = "#6e6a86",
   cursor      = "#e0def4",
-  cursor_text = "#121212",
+  cursor_text = "#12111a",
   cursor_nr   = "#e0def4",
 
   comment     = "#908caa",
@@ -35,18 +35,18 @@ local p = {
   green       = "#9ccfd8",
 
   terminal = {
-    "#121212", "#eb6f92", "#9ccfd8", "#f6c177",
+    "#12111a", "#eb6f92", "#9ccfd8", "#f6c177",
     "#3e8fb0", "#c4a7e7", "#ea9a97", "#e0def4",
     "#6e6a86", "#eb6f92", "#9ccfd8", "#f6c177",
     "#3e8fb0", "#c4a7e7", "#ea9a97", "#e0def4",
   },
 
   groups = {
-    CursorLineNr                          = { fg = "#e0def4", bg = "#121212" },
-    MatchParen                            = { fg = "#3e8fb0", bg = "#1d3139" },
-    Search                                = { fg = "#e0def4", bg = "#403526" },
-    IncSearch                             = { fg = "#121212", bg = "#f6c177" },
-    CurSearch                             = { fg = "#121212", bg = "#f6c177" },
+    CursorLineNr                          = { fg = "#e0def4", bg = "#12111a" },
+    MatchParen                            = { fg = "#3e8fb0", bg = "#1d3040" },
+    Search                                = { fg = "#e0def4", bg = "#40342d" },
+    IncSearch                             = { fg = "#12111a", bg = "#f6c177" },
+    CurSearch                             = { fg = "#12111a", bg = "#f6c177" },
     PmenuSel                              = { fg = "#e0def4", bg = "#282b37" },
     TabLineSel                            = { fg = "#e0def4", bg = "#282b37" },
     FloatTitle                            = { fg = "#3e8fb0", bg = "#1a1c24" },
@@ -63,7 +63,7 @@ local p = {
     SpecialComment                        = { fg = "#c4a7e7" },
     Debug                                 = { fg = "#ea9a97" },
     Underlined                            = { fg = "#c4a7e7", underline = true },
-    Todo                                  = { fg = "#121212", bg = "#ea9a97" },
+    Todo                                  = { fg = "#12111a", bg = "#ea9a97" },
 
     ["@string.escape"]                    = { fg = "#3e8fb0" },
     ["@string.special"]                   = { fg = "#f6c177" },
