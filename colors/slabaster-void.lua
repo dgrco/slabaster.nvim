@@ -13,7 +13,7 @@ local p = {
   cursor_text = "#e4e4e4",
   cursor_nr   = "#e4e4e4",
 
-  comment     = "#cc8c3c",
+  comment     = "#857f74",
   string      = "#73d936",
   number      = "#e4e4e4",
   boolean     = "#95a99f",
