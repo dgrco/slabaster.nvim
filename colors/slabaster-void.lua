@@ -15,7 +15,7 @@ local p = {
 
   comment     = "#857f74",
   string      = "#73c936",
-  number      = "#95a99f",
+  number      = "#e4e4ef",
   boolean     = "#95a99f",
   warn        = "#cc8c3c",
   keyword     = "#dd6f50",
