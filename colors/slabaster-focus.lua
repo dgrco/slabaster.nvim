@@ -27,7 +27,7 @@ local p = {
   operator    = "#e0ad82",
   bracket     = "#bfc9db",
   delimiter   = "#bfc9db",
-  matchparen  = "#26b2b2",
+  matchparen  = "#3d4a52",
   warn        = "#f8ad34",
 
   red         = "#ff5a52",
@@ -45,7 +45,6 @@ local p = {
     Search                    = { bg = "#373f49" },
     CurSearch                 = { bg = "#8e772e" },
     IncSearch                 = { bg = "#8e772e" },
-    MatchParen                = { bg = "#3d4a52" },
     PreProc                   = { fg = "#e67d74" },
     Define                    = { fg = "#e67d74" },
     PreCondit                 = { fg = "#e67d74" },

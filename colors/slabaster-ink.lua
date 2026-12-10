@@ -28,7 +28,7 @@ local p = {
   operator    = "#908caa",
   bracket     = "#908caa",
   delimiter   = "#908caa",
-  matchparen  = "#3e8fb0",
+  matchparen  = "#233848",
   warn        = "#f6c177",
 
   red         = "#eb6f92",
@@ -43,7 +43,6 @@ local p = {
 
   groups = {
     CursorLineNr                          = { fg = "#e0def4", bg = "#1a1b26" },
-    MatchParen                            = { fg = "#3e8fb0", bg = "#233848" },
     Search                                = { fg = "#e0def4", bg = "#463c36" },
     IncSearch                             = { fg = "#1a1b26", bg = "#f6c177" },
     CurSearch                             = { fg = "#1a1b26", bg = "#f6c177" },

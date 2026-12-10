@@ -29,7 +29,7 @@ local p = {
   operator    = "#d3b58d",
   bracket     = "#d3b58d",
   delimiter   = "#d3b58d",
-  matchparen  = "#e6db74",
+  matchparen  = "#344a36",
 
   red         = "#e05252",
   green       = "#3fdf1f",
