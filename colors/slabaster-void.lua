@@ -10,9 +10,9 @@ local p = {
   fg_dim      = "#95a99f",
   fg_faint    = "#52494e",
   cursor      = "#ffdd33",
-  cursor_nr   = "#e4e4ef",
+  cursor_nr   = "#ffdd33",
 
-  comment     = "#857f74",
+  comment     = "#cc8c3c",
   string      = "#73c936",
   number      = "#e4e4ef",
   boolean     = "#95a99f",
@@ -40,7 +40,7 @@ local p = {
   },
 
   groups = {
-    CursorLineNr               = { fg = "#e4e4ef", bg = "#181818" },
+    CursorLineNr               = { fg = "#ffdd33", bg = "#181818" },
     Title                      = { fg = "#ffdd33" },
     Search                     = { fg = "#181818", bg = "#95a99f" },
     Todo                       = { fg = "#181818", bg = "#cc8c3c" },
