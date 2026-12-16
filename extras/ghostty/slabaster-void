@@ -1,7 +1,7 @@
 background = #181818
 foreground = #e4e4ef
-cursor-color = #7c7c7c
-cursor-text = #e4e4ef
+cursor-color = #f43841
+cursor-text = #181818
 selection-background = #484848
 selection-foreground = #e4e4ef
 

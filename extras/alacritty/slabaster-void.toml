@@ -3,8 +3,8 @@ background = "#181818"
 foreground = "#e4e4ef"
 
 [colors.cursor]
-text = "#e4e4ef"
-cursor = "#7c7c7c"
+text = "#181818"
+cursor = "#f43841"
 
 [colors.selection]
 text = "#e4e4ef"
