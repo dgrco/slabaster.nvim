@@ -15,8 +15,8 @@ local p = {
 
   comment     = "#6b6e71",
   string      = "#96b89c",
-  number      = "#bbbec3",
-  boolean     = "#bbbec3",
+  number      = "#9db8d0",
+  boolean     = "#9db8d0",
   keyword     = "#dd9c85",
   type        = "#dad1b5",
   builtin     = "#bbbec3",
