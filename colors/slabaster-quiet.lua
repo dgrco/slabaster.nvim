@@ -9,7 +9,7 @@ local p = {
   fg          = "#bbbec3",
   fg_dim      = "#6b6e71",
   fg_faint    = "#414245",
-  cursor      = "#dd9c85",
+  cursor      = "#dcdee2",
   cursor_text = "#151617",
   cursor_nr   = "#dd9c85",
 

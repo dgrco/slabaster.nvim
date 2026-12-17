@@ -4,7 +4,7 @@ foreground = "#bbbec3"
 
 [colors.cursor]
 text = "#151617"
-cursor = "#dd9c85"
+cursor = "#dcdee2"
 
 [colors.selection]
 text = "#bbbec3"
