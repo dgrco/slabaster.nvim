@@ -4,7 +4,7 @@ foreground = "#c4b8ae"
 
 [colors.cursor]
 text = "#151617"
-cursor = "#dcdee2"
+cursor = "#ede7df"
 
 [colors.selection]
 text = "#c4b8ae"
@@ -28,4 +28,4 @@ yellow  = "#e8c089"
 blue    = "#9fc4da"
 magenta = "#e2adbc"
 cyan    = "#8ad4cd"
-white   = "#dcdee2"
+white   = "#ede7df"

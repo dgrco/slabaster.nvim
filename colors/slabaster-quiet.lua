@@ -9,7 +9,7 @@ local p = {
   fg          = "#c4b8ae",
   fg_dim      = "#6f6b67",
   fg_faint    = "#3f3d3a",
-  cursor      = "#dcdee2",
+  cursor      = "#ede7df",
   cursor_text = "#151617",
   cursor_nr   = "#dd9c85",
 
@@ -18,7 +18,7 @@ local p = {
   number      = "#9db8d0",
   boolean     = "#9db8d0",
   keyword     = "#dd9c85",
-  type        = "#dad1b5",
+  type        = "#e7e0b2",
   builtin     = "#c4b8ae",
   macro       = "#c4b8ae",
   definition  = "#78c4bd",
@@ -38,7 +38,7 @@ local p = {
     "#151617", "#de6e6d", "#8cbd8d", "#d4ad76",
     "#8db1c6", "#ce9aa9", "#77c1ba", "#c4b8ae",
     "#6f6b67", "#f3817f", "#9fd09f", "#e8c089",
-    "#9fc4da", "#e2adbc", "#8ad4cd", "#dcdee2",
+    "#9fc4da", "#e2adbc", "#8ad4cd", "#ede7df",
   },
 
   groups = {
