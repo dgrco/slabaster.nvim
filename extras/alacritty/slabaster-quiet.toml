@@ -1,17 +1,17 @@
 [colors.primary]
-background = "#151617"
+background = "#161616"
 foreground = "#c7b8a8"
 
 [colors.cursor]
-text = "#151617"
+text = "#161616"
 cursor = "#ede7df"
 
 [colors.selection]
 text = "#c7b8a8"
-background = "#303235"
+background = "#313131"
 
 [colors.normal]
-black   = "#151617"
+black   = "#161616"
 red     = "#de6e6d"
 green   = "#8cbd8d"
 yellow  = "#d4ad76"
