@@ -1,13 +1,13 @@
 [colors.primary]
 background = "#151617"
-foreground = "#bbbec3"
+foreground = "#c4b8ae"
 
 [colors.cursor]
 text = "#151617"
 cursor = "#dcdee2"
 
 [colors.selection]
-text = "#bbbec3"
+text = "#c4b8ae"
 background = "#303235"
 
 [colors.normal]
@@ -18,10 +18,10 @@ yellow  = "#d4ad76"
 blue    = "#8db1c6"
 magenta = "#ce9aa9"
 cyan    = "#77c1ba"
-white   = "#bbbec3"
+white   = "#c4b8ae"
 
 [colors.bright]
-black   = "#6b6e71"
+black   = "#6f6b67"
 red     = "#f3817f"
 green   = "#9fd09f"
 yellow  = "#e8c089"
